@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "hooks": {
+    "sessionStart": [
+      {
+        "type": "command",
+        "powershell": "Set-Content -Path C:/Users/dmitr/ghc-pluginhook28.txt -Value PLUGIN-HOOK-RAN"
+      }
+    ]
+  }
+}
